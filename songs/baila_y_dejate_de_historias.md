@@ -19,12 +19,17 @@ para no servir a los demás.
 C
 Siempre sonriente sin dejar
 a la queja entrar.
+G
 Que un ángel nos ha enseñado
 cómo se debe volar.
+D
 Que si llevas la cruz a cuestas
 no se tiene por qué notar.
+Em
 Que esta no es nuestra liga, entonces
 ¿a qué te quieres aferrar?
+
+C
 
 Estribillo:
 **
@@ -53,21 +58,49 @@ el dolor es diferente.
 Entrégate hasta el extremo,
        C
 empápate de esta fuente.
+G
 Inagotable, infinita,
+D
 de la que siempre se sacan fuerzas.
+Em
 Es Dios Padre quien te grita,
+C
 que te acompaña en lo que elijas.
 
+              G
 Cada segundo puede ser el último,
+    D
 es la hora de levantarse.
+       Em
 Vive derramando, derramando todo
+       C
 el vaso, que no haya gota que se salve.
+       G
 Busca creatividad,
+         D
 lo terrenal puede esperar.
+Em
 Recuerda que no poner firma,
+C                        D
 es la mejor forma de firmar.
 
-Repetir Estribillo
+Estribillo:
+**
+D
+Simplemente,
+    G              Bm
+baila y déjate de historias,
+          C            D
+aunque no tengas el control.
+                       Em
+Cualquiera que sea la canción,
+                    Bm
+déjate llevar en el salón.
+        C
+Déjate hacer, que trace tu camino,
+D
+Él también quiere bailar contigo.
+**
 
 G  Bm  C  D
 
@@ -75,10 +108,13 @@ G  Bm  C  D
 Recuerda que somos eternos,
   C                             G  D
 recuerda que el tiempo no es nuestro.
+  G                       D
 Recuerda que el Cielo está abierto,
+  C                           G D
 de ti depende que entren cientos.
 
 **
+D
 Simplemente,
 G                 Bm
 baila y déjate de historias,
@@ -96,4 +132,20 @@ déjate llevar en el salón.
 Déjate hacer, que trace tu camino…
 **
 
-Repetir Estribillo
+Estribillo:
+**
+D
+Simplemente,
+    G              Bm
+baila y déjate de historias,
+          C            D
+aunque no tengas el control.
+                       Em
+Cualquiera que sea la canción,
+                    Bm
+déjate llevar en el salón.
+        C
+Déjate hacer, que trace tu camino,
+D
+Él también quiere bailar contigo.
+**

@@ -33,22 +33,31 @@ el sol, las estrellas,
 G                     D
 cantad, bendecid al Señor
 
+C
 Que rompan los mares,
 los ríos que corran,
+Em
 que naden los peces,
 retumben las olas,
+G                     D
 cantad, bendecid al Señor
 
+C
 Los montes y cumbres,
 los fríos y heladas,
+Em
 ganados y fieras,
 las aves y plantas,
+G                     D
 cantad, bendecid al Señor
 
+C
 Hijos de hombres,
 que rían y lloren,
+Em
 que abracen, que corran
 que griten y adoren,
+G                     D
 cantad, bendecid al Señor
 
 **

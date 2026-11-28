@@ -14,8 +14,11 @@ Llenas todo en silencio,
 Cristo transfigurado,
   Bm                D                  E
 y nuestros latidos suenan divinizados.
+ A              C#m
 Un instante se abre,
+ F#m            C#m
 a un presente sin tiempo,
+  Bm                       D  E
 ¡no cabe, no cabe en la razón!
 
 Bm                         E
@@ -38,12 +41,17 @@ veamos cada corazón,
           E
 el Cielo aguarda.
 
+              A
 ¡Que el Cielo aguarda!
+         Amaj7
 ¡El Cielo aguarda!
 porque se oyen
 desde lo alto
+         F#m         B
 nuestras plegarias.
+  Bm                    D
 El rumor de una revolución,
+          E
 el Cielo aguarda.
 **
 
@@ -57,8 +65,11 @@ sediento de tu Presencia,
 cien mil van como uno
         E
 para ofrecerla.
+ A              C#m
 Nuestras voces son eco,
+ F#m            C#m
 de una misma promesa,
+  Bm                        D  E
 ¡no cabe, no cabe en la razón!
 
 Bm                         E
@@ -81,13 +92,19 @@ veamos cada corazón,
           E
 el Cielo aguarda.
 
+              A
 ¡Que el Cielo aguarda!
+         Amaj7
 ¡El Cielo aguarda!
+            A7
 porque se oyen
 desde lo alto
+         F#m     B
 nuestras plegarias.
+  Bm                    D
 El rumor de una revolución,
+          E
 el Cielo aguarda.
-          A
-El Cielo aguarda.
 **
+
+A G D

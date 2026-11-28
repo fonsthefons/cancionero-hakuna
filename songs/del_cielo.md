@@ -63,42 +63,71 @@ a la espera, les quiere mirar.
 
 C G7 (x4)
 
+         C            G
 Pastores y reyes magos,
+      F        C
 caen a sus pies.
+           F              G
 Dios reina desde un establo
+         C   C/B   Am
 en una cuna de Belén.
+Dm  G          C
 Viva su sencillez.
 
+         C             G
 Cabalgando a carcajadas,
+      F              C
 en las rodillas de José.
+           F        G
 Devuelve la inocencia
+         C   C/B    Am
 al corazón que se fue.
+Dm           G           C
 Buscando una triste madurez.
 
+Am                 Em
 Y tantos que abandonamos
+             F
 nuestras ilusiones.
+       Am         Em
 Por proyectos y planes
+             F
 de futuro mayores.
+G                                F
 Hoy viendo el rostro del niño Jesús,
+F                           Dm              
 reconocemos nuestra esclavitud,
+                       G           G7
 y le pedimos que nos libere con su luz
 
 **
+C       G      C
 ¡Creo que este niño
+G        C G C G
 viene del Cielo!
+C        G     C
 Vemos en el pesebre
+      G       C G C G
 de quién es su Reino:
+          F
 de los pequeños
+               C
 que quieran entrar.
+         F
 Allí los pobres encuentran
+     C
 su hogar,
+       F
 en la cuna hay un Dios que,
+        G               C
 a la espera, les quiere mirar.
 **
 
 C G7 (x8)
 
 **
+C       G      C
 ¡Creo que este niño
+G        C G C G
 viene del Cielo!
 **

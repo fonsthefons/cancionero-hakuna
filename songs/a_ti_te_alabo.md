@@ -51,8 +51,27 @@ Todo ser que aliente alabe al
                     G
 Señor y grite bien fuerte:
 
+Estribillo:
 **
-(Estribillo)
+        C
+A ti te alabo, Señor, en tu templo.
+        G
+A ti te alabo con todo el firmamento.
+        Am
+A ti te alabo con todo lo que Tú has hecho.
+        F
+A ti te alabo Padre, Hijo, Amor eterno.
+
+        C
+A ti te alabo con trompas y flautas,
+        G
+A ti te alabo con tambores y danzas,
+        Am
+A ti te alaban criaturas y animales,
+        F
+A ti te alaban las montañas y los mares.
+Am – G/B – C – C/E – F
+A ti te alaban
 **
 
          C

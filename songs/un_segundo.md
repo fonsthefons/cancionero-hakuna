@@ -75,7 +75,30 @@ en cada don que puedo hacer.
 Tu recibes mi regalo,
 al Cielo miras a agradecer.
 
-Repetir Estribillo
+Estribillo:
+**
+ G
+Reviento de amor,
+          C
+estoy temblando de gozo.
+    D
+Te como con la mirada,
+       B7              Em    D
+estás aquí y no estás solo.
+
+Cada lágrima, cada risa
+en mi memoria se han grabado.
+Cada detalle de tu cuerpo
+y de tu alma fueron pensados.
+No creo que aguante más,
+contenerme aquí detrás.
+Quiero entrar, hacerte mío,
+curar tu herida si me la das.
+       C                           D
+Si por un segundo vieras cómo te miro,
+                      G
+no querrías ver nada más.
+**
 
 G C D
 

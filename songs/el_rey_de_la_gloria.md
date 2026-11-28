@@ -5,7 +5,7 @@ link: "https://open.spotify.com/track/0OlkJiyabHjmQVgENbSo2n"
 song_tags:
   el_arte_de_vivir: []
 ---
-Intro: E
+Intro: E A (A = Esus)
 
 E
 Del Señor es la tierra y cuanto la llena,
@@ -23,12 +23,18 @@ del Señor?
   A                                E
 ¿Quién puede estar en el recinto sacro?
 
+E
 El hombre de manos
+                       A
 inocentes, y puro corazón,
+A
 que no confía en los ídolos ni jura
+                     E
 contra el prójimo en falso.
 
+A                                E
 Ése recibirá la bendición del Señor,
+A                             E
 le hará justicia el Dios de salvación.
 
 B                      A

@@ -67,7 +67,22 @@ tú siempre tendrás mi perdón
 te falta perdonarte a ti.
 
 **
-(Estribillo)
+Estribillo:
+                C
+Y es que no hay nada,
+             Am
+nada, nada, nada
+              F
+que puedas hacer
+            G
+para que te deje de querer.
+                 C
+Y es que no hay nada,
+              Am
+hagas lo que hagas,
+      F             G
+por favor, deja de decir
+que no eres amada por mí.
 **
 
 Solo: Dm C G Am – Dm F G
@@ -102,5 +117,20 @@ y no sepas levantarte
 si estás perdido pide ayuda.
 
 **
-(Estribillo)
+Estribillo:
+                C
+Y es que no hay nada,
+             Am
+nada, nada, nada
+              F
+que puedas hacer
+            G
+para que te deje de querer.
+                 C
+Y es que no hay nada,
+              Am
+hagas lo que hagas,
+      F             G
+por favor, deja de decir
+que no eres amada por mí.
 **

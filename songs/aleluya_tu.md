@@ -32,15 +32,23 @@ Em  C G  C  D G
 Aleluya, aleluya.
 **
 
+Em               D/F#
 Cómo será el paraíso,
+            G
 tan bello es vivir en Ti.
+C
 Tan solo podré
+              D
 alabarte mi Dios,
+Em          D/F#   G
 no hay nada más que yo
+C   D G
 pueda pedir.
 
 **
+Em  C G  Em  C G
 Aleluya, aleluya,
+Em  C G  C  D  G
 aleluya, aleluya.
 **
 
@@ -67,26 +75,38 @@ C  D G
 Aleluya.
 Tú eres el Dios que me salvó.
 
+Em  C G
 Aleluya.
 Dios de toda creación.
+Em  C G
 Aleluya.
 Dios que da vida a los deseos.
+Em  C G
 Aleluya.
 Dios de promesa cumplida.
+C  D G
 Aleluya.
 Tú eres el Dios que me salvó.
 
+Em  C G
 ¡Aleluya!
+Em  C G
 Dios de toda creación.
 ¡Aleluya!
+Em  C G
 Dios que da vida a los deseos.
 ¡Aleluya!
+C  D G
 Rey de promesa cumplida.
 ¡Aleluya!
 
+Em  C G  Em  C G
 Aleluya, aleluya,
+Em  C G  C  D  G
 aleluya, aleluya.
 
+Em  C G  Em  C G
 Aleluya, aleluya,
+Em  C G  C  D  G
 aleluya, aleluya.
 **
