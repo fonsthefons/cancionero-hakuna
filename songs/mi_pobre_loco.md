@@ -37,13 +37,13 @@ G
 Y yo te canto a ti, mi Pobre Loco
 **
 
-Am                       G
+C                                      F
 Me has hablado rozando el latido de mi corazón
-Am
+Am                           G
 Escondido en silencio, mucho tiempo
-        G
+C                                            F
 Necesito la fuerza que me das para sonreír y amar
-Am                  G    F       C
+Am                              G
 Como lo haces tú, como lo haces tú
 
 Am                       G

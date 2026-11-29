@@ -44,13 +44,13 @@ No me dejes, (oh, no, no),
 Madre mía.
 **
 
-Em                F
-Bendita sea tu pureza,
 C
+Bendita sea tu pureza,
+Em            F
 y eternamente lo sea,
-Dm            F
+C                    G         F
 pues todo un Dios se recrea en tan
-G          C
+G        C
 graciosa belleza.
 
 Em                F
